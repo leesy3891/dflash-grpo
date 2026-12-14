@@ -1,0 +1,17 @@
+# Python and build caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+build/
+dist/
+.DS_Store
+
+# Experiment outputs (traces, training runs, checkpoints, records) stay outside the repository
+/work/
+/record*/
+/results/
+*.log
+*.pid

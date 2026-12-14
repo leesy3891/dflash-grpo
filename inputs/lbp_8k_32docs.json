@@ -1,0 +1,568 @@
+{
+ "schema": "dflash.prompt_manifest/1",
+ "prompt_source": "longbench-pro",
+ "bucket": "8k",
+ "language": "English",
+ "context_length": 8192,
+ "reasoning": "on",
+ "seed": 42,
+ "documents": 32,
+ "selection": "LongBench Pro rows of the 8k bucket shuffled with random.Random(42), pinned ids reused in this order (batch_sweep --prompt-ids-from); B consecutive documents per group",
+ "derived_from": "ordered ids and token hashes of the frozen prompts of record_arch_batch/lbp_overheadfix_8k_o4096_20261011/<model>/prompts_s8192.json (the documents of lbp_docgroups_8k_o4096_20261012 and the oracle teacher sweeps); copied 2026-10-17, no result data",
+ "ids": [
+  "88025e3c56a38a93740619e9b76a4197ab93ef993519a58f142a1b873d8fbce6",
+  "ed4286234d7df5fda6d780aca37d595397e62a9d219af08f91c3c4d0300cfed0",
+  "452a9701ca7a183850bc4375313ec1872a6ceec616e4b36716e75bf3bfcbe0bc",
+  "00c0b219ee4418232f0f2173ac4d2659a068be1f501137591059cb5aefb5c95f",
+  "49e397bb0bffc592a850e05a03327bc1f7d38b9ca260bbebc9bd7f655231f17b",
+  "4a18cd220c3887427515f73621ae3c7e93c50fba2dfbe3265719415b5377936a",
+  "6604a9e8d7e903987942cb8171673896bd24498d121ae56d771b3edc778fdd8c",
+  "ae9724ab726c53deaf62e7a155b62ad911acd6f21a4b3bc7c64f1e1a33efa7a9",
+  "d8f45707a16361a556f38d5c04c2d581406115400f960a05df2a1ab37fb95dd1",
+  "fad470884f6745b2cbfd57cb0e50c24c6705397e9bcd2a5e6ef37b8beb9f71e3",
+  "3c4f9e313464e5d03863f50296689c5fa2e304b1976836fb69bafec81f470337",
+  "dca87a10c51bbdcec51615842f3bfb7e6546d1e062dabf3ceb4d07e8044cb344",
+  "6fd477bf317974087e3e498500a20616a8a6001b5ebca283b0421fd5a5f7fc80",
+  "29f2b2619d42bd84ad7a85b12e0d8df67bb879643eeb2be4a28681c6eda5f25b",
+  "3417102ad7c330e934c031c74b325364f1210aff64adaf3eee8014559242145a",
+  "5868ef99f13904b5cce84b5d6c82abf0a326d7837cee58004089f06a419fb79f",
+  "c0e614430484e3c1dbb16f653f9a8cd08748a0ba9707b13bbcd4b631635dfbbc",
+  "013b306d48f2253d228353c398bffaed47ae1e9805430b6473ac22dca51859d6",
+  "ed0352119df82027fc97998c34b1834db66d62d9ce27bc752757e53bf559bbb4",
+  "439599902b1f201b4480d031401ee2915c88f0d9653f108d458a9240da63c389",
+  "04261d686dd4a7f8ec6daade513e0cbb224753dc08e0f39850a1c01cb1ec4d36",
+  "13d9a05feb18202575a9eb0dd5dd52afb7f36a8fc0d013c1ee832dd7317ec1df",
+  "cde0c790c8355f9d222a406c2366ebff8953b50a6ce2601ff0705ee6a1f6e62a",
+  "1032b962334bf84f6dce77c71c0e8fc39d70ad27704d6cf4d046fffdd3226f57",
+  "46feb49aebfe8be069aa97f207d0dd630e1cf4fe64daa54e7d9f28ac5b0162b3",
+  "768336160098ebdac58ed9be151d0819c2aaf6acf4b6a01c3343d99085205c4a",
+  "92211bb6bf72fbebd600c933248c34c849889637c3cea9bc806ce4f24b10812d",
+  "b81d4f297ef610cc22d23c96dc6ba3ae4b9ba87320bee46ad5f0011fb321c846",
+  "86c438051aa513e6e880420817b9d6fe81b284edff463e5651bd8ad1f5662c63",
+  "848506fa50e72871fbf60fc45eac726ba70477d43a2544ea5bc8a064aa435e6d",
+  "b275cf9fff6a443a063184e236d66fb78e3236918871d6342d4d89095bc56b30",
+  "0922172ae38b9d97336c368c074917d4e23e42c9864f062034238b2b6a70bd6b"
+ ],
+ "expected": {
+  "qwen3-8b": [
+   {
+    "token_sha256": "0a729fa608971af35046f53a139bb76a5cee4db3d560635a7f2d9b86c26a74dc",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "30e05cda4b15dc05cb097d18134b1c481742d5f4174e5d8f1f0e340b4d2feec9",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "a35fdafcd2a1a0e34c083452f5f38646599383b1a1285f4f3a016b869849489f",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "e5c66711b6e4715744227e17521f641a9ab42c0d5443783066e1d4acb43967e0",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "ca9d37f075e65d4267a26506dcad338226f4905ae57f4ae4fe41a5636bb23385",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "c6963f2a14c79dc4e45deb5e1bf3f62437ddbe7d94b7119c19ffb1acf16eeaa3",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "9254f5623206efcc229ec1f769dcec6c2a654680b5bc28c06128c445bbb56514",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "0e0376db569ea8b74736dce6c5c6e19076aabc8391e71e084ba7ea454dbac836",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "c6db41a67ba27783145a41927e389d23e8fa5acd9a2bf92889f00bfa148ddb01",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "45059f8044e16a07008b1c3fe748f69de939008d8b4e8c585803e827050e7820",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "5b2cc6c6d0ddf169b54473cc725ecdef3c7c3867af4d49da062ce250c0b77ebc",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "814450241707429d163f0f5b91d3ea111cbfdfc280e6d920730a974730b38a0c",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "290782a9b4cad53b7810abc37dfc47b16812d52f91929ade74a29631491b388e",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "0fee66e1b29ed62b25c95ed3d67f3a3c25ae7e845656e91f4b213f6b298ffe19",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "159283611e183ac9dc75fa4f4b54bc7f516a6ec0f9ef9c52ab8b2bdbc2f41b66",
+    "actual_tokens": 8190
+   },
+   {
+    "token_sha256": "63ec097e4c735c025cd79240d8e5a1cfbbc476c11059be10b7394d90d38f82ff",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "e6393c3d93ba3f239e50d6a2804ecd8f4aa4265cd1ced995bc42074d0183114e",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "5c5c02759baef231fc6e9974b7302d69202f13641dc24c66391da0779ebcdb96",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "cf90bcee2b6f87c37abb964bf9eeb6ae79a94e087c28da8db2efa4fc271f3545",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "f2637ad80ca36287c59ea909993c365d76767d6e7b143cb279c1e5ad7183092d",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "7735ce1311cce6c5f0afceab5973c348f5f1071350582c229f52f34da5cd43eb",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "6d0c7de1286fcffc47530169466b4674165c1f572931b6757d75e87deeb05ad1",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "42b7a3f747b25195cdffe968e07acd5025132880e38f5ea8b79248b130b7d92d",
+    "actual_tokens": 8193
+   },
+   {
+    "token_sha256": "4c5d52629c53513972e99cd4ca1c5c0edc703bd5f2f04744f70c9bf77beb753f",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "632e20334135cd06289e7c3dc4d5bd8bb7a36a5b446f589d2e4fb72af8e4badd",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "a2456f5e13adfe74a95285871afaae68bf3389ee0f73290e72c19122f338d7f5",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "58444b5ba95a8c04d7b3f2d847534d6fe1be395a74610615b116e74591bb576f",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "b96cd8843e82a2660e73e7c53af5253f241b7ca3c700f4a254777bd5a5a8f618",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "8893804bffdd4af72762dc5327fc101a1a98f94f0b1a97a9fb00fffde7bac660",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "c5fe452b599e2c8e4756a7e8dc7d6563d9cb3db0c40f72c72015ad55abf0cee0",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "528bcbb611842f05ba16162eb39a7ad60ab45fff62a881d9fc8585d5323042d3",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "ac80b8030bfd4a2cd6e9882b35aa70d11afd724da8668d9cd76709dc8f8ce199",
+    "actual_tokens": 8192
+   }
+  ],
+  "qwen3.5-9b": [
+   {
+    "token_sha256": "8d298b50cc11e3df15564f6f01210702c1fd8ec38142b2dee7e904997bc3e342",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "3b101bd0dc688f09b6b6e3e1ec56805e9f5f94d760630c5df3600b8c58a24c25",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "e33f52f4cf21448864040959f57118d2a8060c1e4ac03055e91b132369ae7abf",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "697e555cd0c7103f98a4e0affae0a4404b3bf4f66f3edc7c4ffd5d68544b8bb5",
+    "actual_tokens": 8193
+   },
+   {
+    "token_sha256": "bc91882d657ed53ac38c9eaef024eee6fd119f21f91955fdb15dc30c6660f8b9",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "217069a463f2f9a055a137768fc5cd5b98fc3e25a099d5e4e80fde4cd01898be",
+    "actual_tokens": 8191
+   },
+   {
+    "token_sha256": "f05960407592233c87bb706a9c47e4a7d851a017d77160420841b655ad87be41",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "7a82b9c1a3ed1276f84cfbd85e4c143e7f5a5ecf7004df9ed2518c19e89db54f",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "fc67d0516c98e8ef003e0f0423ec0e85d23576c712c7bb1ecebe4a7c6fffb45f",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "f01ae52dc2e205dfde4b8240154dd5eac198398f2580857f71c6f630e240040e",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "7ab6687377c5a87d16feea6a9fdd637604bc82021c4a5d92c416ec085e10fc09",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "19e71392f4e0183710be985ba84c3392a941f8e3b50a06053c2cdcb84b6147d9",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "8d910e7cbcf760913fad40605b4c21bebdd632c1610502586ed7275b6ccc62fd",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "d5139e526fd9fd69f651450a50546bf367fc82ebe48cd9ddb24da10e34af2bcb",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "85408267b60a07fe0d5dce0c607333cc89f166d0735bfd571f4e21816877fef2",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "ab4f8d80fd07a75dcb9468b4e8b3edecf63535c05f9ac348da2218ba15e2d3ca",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "cc4cf7d532774825c83a1594793285e8f3aefce7d245baa0b3f687883fa495e8",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "57e512a64248b58c0abc8e839bad9936bb7bb93aa96712c652cc4e1fbe4fefdc",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "24031596e014aec738f4f2188e121d6a3a2aae59ec45f34fc5fc51d4b84c2bf2",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "15ab49b30a5e8f92bc3a94caa9b753d7fe7b2b8534574c7ee4ef98399117af21",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "00aa13588011fbedf36e821c0090ed4f1935bbc4317506fc122896899c73df25",
+    "actual_tokens": 8193
+   },
+   {
+    "token_sha256": "02ea990109d951c143e8669afe7ae066fe6ebcf9fb91f6f49ef1acfe795e73a2",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "babf133d0f03819df9593bcb96231bd313ef66655df7b2ac58bbc17285455bbd",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "e98b195922add95d404d91a4236999ce8dec7efe76e111fc67d71184f1caae48",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "14e4417cd34d7fdcc68bc81972f902a4592a5a97a0617d4268652eb883b81919",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "be56c6b5d74776e430b875f1de6f4d78f0c9708baa1c7b8d3861c5c133dc71f9",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "35e9142dbfb8d64ca340b630c6f8448b6ac2895827986b18a0fe5225f5d1fa67",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "64a9ba8b49571eed526ed9ef49b26a19bbb0baa931fbf55d0ae8399869e34917",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "7806795861c21236e49fb4bbe7e584b01b0c5f09673d8ee0c0df680b76198e93",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "1cacd4c469559efdea7f9b847c3cf5765e0ea043dfdbed9e6516328ccbf1d33b",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "c34a1f7b15555aaf1d1946eb27d1e80931c3d879c22c7baad37af7e27f52e40e",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "16b7863811ec7c073663f6853c0699e984d5c5b67b2ef74bd20ab4a525219f8e",
+    "actual_tokens": 8192
+   }
+  ],
+  "qwen3.5-35b-a3b": [
+   {
+    "token_sha256": "8d298b50cc11e3df15564f6f01210702c1fd8ec38142b2dee7e904997bc3e342",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "3b101bd0dc688f09b6b6e3e1ec56805e9f5f94d760630c5df3600b8c58a24c25",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "e33f52f4cf21448864040959f57118d2a8060c1e4ac03055e91b132369ae7abf",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "697e555cd0c7103f98a4e0affae0a4404b3bf4f66f3edc7c4ffd5d68544b8bb5",
+    "actual_tokens": 8193
+   },
+   {
+    "token_sha256": "bc91882d657ed53ac38c9eaef024eee6fd119f21f91955fdb15dc30c6660f8b9",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "217069a463f2f9a055a137768fc5cd5b98fc3e25a099d5e4e80fde4cd01898be",
+    "actual_tokens": 8191
+   },
+   {
+    "token_sha256": "f05960407592233c87bb706a9c47e4a7d851a017d77160420841b655ad87be41",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "7a82b9c1a3ed1276f84cfbd85e4c143e7f5a5ecf7004df9ed2518c19e89db54f",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "fc67d0516c98e8ef003e0f0423ec0e85d23576c712c7bb1ecebe4a7c6fffb45f",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "f01ae52dc2e205dfde4b8240154dd5eac198398f2580857f71c6f630e240040e",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "7ab6687377c5a87d16feea6a9fdd637604bc82021c4a5d92c416ec085e10fc09",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "19e71392f4e0183710be985ba84c3392a941f8e3b50a06053c2cdcb84b6147d9",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "8d910e7cbcf760913fad40605b4c21bebdd632c1610502586ed7275b6ccc62fd",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "d5139e526fd9fd69f651450a50546bf367fc82ebe48cd9ddb24da10e34af2bcb",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "85408267b60a07fe0d5dce0c607333cc89f166d0735bfd571f4e21816877fef2",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "ab4f8d80fd07a75dcb9468b4e8b3edecf63535c05f9ac348da2218ba15e2d3ca",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "cc4cf7d532774825c83a1594793285e8f3aefce7d245baa0b3f687883fa495e8",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "57e512a64248b58c0abc8e839bad9936bb7bb93aa96712c652cc4e1fbe4fefdc",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "24031596e014aec738f4f2188e121d6a3a2aae59ec45f34fc5fc51d4b84c2bf2",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "15ab49b30a5e8f92bc3a94caa9b753d7fe7b2b8534574c7ee4ef98399117af21",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "00aa13588011fbedf36e821c0090ed4f1935bbc4317506fc122896899c73df25",
+    "actual_tokens": 8193
+   },
+   {
+    "token_sha256": "02ea990109d951c143e8669afe7ae066fe6ebcf9fb91f6f49ef1acfe795e73a2",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "babf133d0f03819df9593bcb96231bd313ef66655df7b2ac58bbc17285455bbd",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "e98b195922add95d404d91a4236999ce8dec7efe76e111fc67d71184f1caae48",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "14e4417cd34d7fdcc68bc81972f902a4592a5a97a0617d4268652eb883b81919",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "be56c6b5d74776e430b875f1de6f4d78f0c9708baa1c7b8d3861c5c133dc71f9",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "35e9142dbfb8d64ca340b630c6f8448b6ac2895827986b18a0fe5225f5d1fa67",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "64a9ba8b49571eed526ed9ef49b26a19bbb0baa931fbf55d0ae8399869e34917",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "7806795861c21236e49fb4bbe7e584b01b0c5f09673d8ee0c0df680b76198e93",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "1cacd4c469559efdea7f9b847c3cf5765e0ea043dfdbed9e6516328ccbf1d33b",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "c34a1f7b15555aaf1d1946eb27d1e80931c3d879c22c7baad37af7e27f52e40e",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "16b7863811ec7c073663f6853c0699e984d5c5b67b2ef74bd20ab4a525219f8e",
+    "actual_tokens": 8192
+   }
+  ],
+  "gemma-4-26b-a4b": [
+   {
+    "token_sha256": "629722eaffb288bb6cc542dea09516c3acdac4cc3c268e1b9042e63f8ecaf409",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "afc4addb4a2feead0079647a99e82cb1265c0ca0ae2e930dc4f1d9863b59493b",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "3e94bd6b232086a5aa5e9906c9b7efeb0560d1b5dd782a049d4ad9850ea74a24",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "973cd57095ce2afa12ffaf2a2b0f4db8def46ca2d6f1d4e77ef41fceb527ed39",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "901c6728383bb432da8339168d20611b8248485163d9090287e92a1fe4734fa6",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "4b11850d37125eaafc01e8cf1b4b73abf32af5f5420639b28b4584c5bfad2e8f",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "61142441909c83800c3f3525d1326d4da75ce7c76a54e82004766e00ba80c495",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "89b3f8512ec1d4d60fd3ff5c43d877dfcc95401195930168cdd7f08870106758",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "60574e885a63fcf87fcacdfea03e7b056c9befb3352f2d00243875f4ac695f9f",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "eddb5b86cbad06c8309adbe1b66a051c901b639884feb92519d0b5fed3a17322",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "c860b3dda769c6ab1eaadda051cda8c7ea4717935d0794e953da455ae6076917",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "825546fc75a426e2152c06c8a300855ec4d51f02e9d5205b8cefd51eb5b3ac93",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "44c2eefbe9da9647b98c61536cc56d8d031a8530673368d31aa0589f63dfa192",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "848b7c52196baa222987b91ec31f488f219ce6ffe336eaf2696f939d01b4ba88",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "d2ed9aad406f87b957ad5823101b8cf7fe4e5f1e64ecbef03ea3462518b8be67",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "764438cf309082bcd5646793616821f8030c7533f20e26b33ffbd017faa8610e",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "5d48d5c83b5a1ae92642c494ac4e62f813dd903614a9f239fabcbe20f1ca667f",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "ef97aa1241a0e63686978c45b7c0a5df30db357d01f79cafa1f846d265ee8bdb",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "466592c9d4cb545320f5703aaf5bfa53b4b687ee2c0e870123c5d32391c96452",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "40938dd799e5d0c1a87350caf612010add5607eb5c9b55eee212cc76eb3ae5aa",
+    "actual_tokens": 8191
+   },
+   {
+    "token_sha256": "e838b6631a101824da1789b77d8c89fb98867e98e8887ddeb66ff7811e6737e8",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "ced434b42fcef9cbd512e893cffa976e93dc569387b8f12863b06a56042cf3b6",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "bbcabb97db67650b3e1bb284ddbb54275199d5a83cf7729afc217f4fa6ca6c3a",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "c3e31487f417c0e108f9e24928037beed1222ee3e0282628672f47ac47d5ac7a",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "0a9c0c9d0cd1fb783b45d45d1320b098932a6b250ab82513e2e2c4d372f410f0",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "7819a449d7c7878f4cecd1e2be07c6abdc9152619ecbbeaa365c1169a296eace",
+    "actual_tokens": 8193
+   },
+   {
+    "token_sha256": "514cf7d01c233b71961ce0dfbfa43c472e426683b7f8333be3468158b702924a",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "569605f22a7fa144cac79bd21f9d573f3634dcc6b3f7109f74a4c4e57d82f341",
+    "actual_tokens": 8023
+   },
+   {
+    "token_sha256": "ed1300bc762f5b2ff1ef56a41825b98c5e61282d19c8a4a41cda820b5a726d08",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "6312413e97afc58d00252832da8f6728794e2066cb106c4c5afa6db2092e7e6f",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "ac144c16b8c727070929ecd1170c5efdb57c74631dc74bd3fa39c199410abde0",
+    "actual_tokens": 8192
+   },
+   {
+    "token_sha256": "47c57e5f91e4ddc6c9e223b8798252d5fe794939ae3bc337bd0d057f5050625b",
+    "actual_tokens": 8192
+   }
+  ]
+ }
+}

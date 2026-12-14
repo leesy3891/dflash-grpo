@@ -1,0 +1,23 @@
+# Environment of the measured runs: Python 3.11, CUDA 12.9 (driver 565), 4x NVIDIA RTX A6000 48 GB, Linux.
+#   pip install -r requirements.txt
+#   pip install --no-build-isolation causal-conv1d==1.7.0   # optional, see README (Qwen3.5-9B GDN short conv)
+--extra-index-url https://download.pytorch.org/whl/cu129
+torch==2.13.0
+triton==3.7.1
+transformers==5.16.1
+tokenizers==0.23.2
+safetensors==0.8.0
+accelerate==1.14.0
+huggingface_hub==1.30.0
+datasets==5.0.1
+numpy==2.3.5
+# Qwen3.5 gated-delta-rule kernels (the GDN kernel choice changes bf16 numerics and acceptance; keep this version)
+flash-linear-attention==0.5.2
+nvidia-ml-py==13.610.43
+jinja2==3.1.6
+sentencepiece==0.2.2
+tqdm==4.70.0
+requests==2.34.2
+# CPU unit tests (test/unit)
+pytest==9.1.1
+# vllm==0.28.0 is needed only for MoE targets (fused experts kernel); Qwen3-8B / Qwen3.5-9B do not use it.
